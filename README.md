@@ -41,11 +41,17 @@ Người tạo ra: Lê Trần Thiên Phát
 * **Cơ chế ghi bất đồng bộ & Failover:** Tích hợp hàng đợi ghi dữ liệu nền (tránh xung đột SHA và giới hạn tốc độ API của GitHub) cùng chuỗi tự động chuyển đổi API Key / Model khi gặp lỗi quá tải.
 * **Chế độ Khách (Guest Mode) & Ghi nhớ thiết bị:** Cho phép dùng thử không cần đăng ký (có giới hạn lượt hỏi 100/ngày) hoặc tự động đăng nhập trong 30 ngày trên thiết bị tin cậy.
 
+## 🛠️ Công nghệ sử dụng
+* **Frontend & Backend:** Python, Streamlit (`>=1.39`)
+* **AI Engine:** Google Generative AI (Gemini API — hỗ trợ Streaming & Vision)
+* **Lưu trữ & Bảo mật:** GitHub REST API, `cryptography` (AES-256-GCM, PBKDF2HMAC), `streamlit-cookies-controller`
+* **Xử lý tệp & Tài liệu:** `pypdf`, `Pillow`, `pytesseract`, `fpdf2`, Python `zipfile` & `xml.etree`
+
 
 
 # WEB GO — Trình duyệt của người làm chủ dữ liệu
 
-Ngày ra mắt: 1/10/2026
+Ngày ra mắt: 1/10/20226
 Người tạo ra: Lê Trần Thiên Phát
 
 WEB GO không chạy đua với Chrome hay Edge ở số lượng extension. Nó được xây dựng quanh một triết lý khác: tốc độ tuyệt đối, quyền riêng tư mặc định, khả năng tùy biến sâu, và quyền sở hữu dữ liệu hoàn toàn thuộc về bạn. Mỗi dòng code trong WEB GO đều phục vụ một mục đích cụ thể, không có gì bị giấu sau những lớp UI bóng bẩy.
@@ -68,9 +74,5 @@ Toàn bộ dữ liệu nằm trong một thư mục duy nhất — ~/.webgo_data
 
 Tải WEB GO tại: https://drive.google.com/drive/folders/1gbdu7QhDQjlhOk2xlIsmGZ-PK6UJDZH4?usp=sharing
 Lưu ý: Khi tải xuống nhớ tải toàn bộ thư mục kèm file sha256 đi kèm với phần mềm để đảm bảo bảo mật.
-## 🛠️ Công nghệ sử dụng
-* **Frontend & Backend:** Python, Streamlit (`>=1.39`)
-* **AI Engine:** Google Generative AI (Gemini API — hỗ trợ Streaming & Vision)
-* **Lưu trữ & Bảo mật:** GitHub REST API, `cryptography` (AES-256-GCM, PBKDF2HMAC), `streamlit-cookies-controller`
-* **Xử lý tệp & Tài liệu:** `pypdf`, `Pillow`, `pytesseract`, `fpdf2`, Python `zipfile` & `xml.etree` (OOXML parser)
-```[cite: 1]
+
+
