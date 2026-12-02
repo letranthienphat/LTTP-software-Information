@@ -1,3 +1,6 @@
+# Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát)
+
+
 # LTTP AI Study (trước đây là LTTP AI Online)
 Ngày ra mắt: 15/11/2026
 Người tạo ra: Lê Trần Thiên Phát
