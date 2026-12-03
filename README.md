@@ -79,3 +79,84 @@ Tải WEB GO tại: https://drive.google.com/drive/folders/1gbdu7QhDQjlhOk2xlIsm
 Lưu ý: Khi tải xuống nhớ tải toàn bộ thư mục kèm file sha256 đi kèm với phần mềm để đảm bảo bảo mật.
 
 
+
+# 📦 Nexus Special Extract v3.0.0 — Tính năng
+
+## Giới thiệu
+
+**Nexus Special Extract** là công cụ nhỏ gọn dành cho Windows, giúp **chạy trực tiếp** phần mềm, game hoặc ứng dụng đóng gói trong file nén `.7z` / `.zip` mà **không cần giải nén thủ công**. Điểm đặc biệt: công cụ **tự động phát hiện và đồng bộ các thay đổi** (save game, cấu hình, dữ liệu mới) ngược trở lại file nén gốc sau khi dùng xong.
+
+Phát triển bởi **Trần Thiên Phát** — mã nguồn mở tại:  
+🔗 https://github.com/letranthienphat/Nexus-Special-Extract
+
+---
+
+## ✨ Tính năng nổi bật
+
+### 1. Chạy trực tiếp từ file nén — không cần giải nén thủ công
+Chỉ cần chọn file `.7z` hoặc `.zip` và bấm chạy. Phần mềm tự động giải nén vào bộ đệm tạm (`cache/`), tìm file thực thi bên trong và khởi chạy ngay — không cần thao tác giải nén rườm rà.
+
+### 2. Tự động phát hiện file thực thi
+Sau khi giải nén, công cụ quét toàn bộ cây thư mục để tìm các file `.exe`, `.bat`, `.cmd`:
+- **1 file duy nhất** → tự động chạy luôn.
+- **Nhiều file** → hiện hộp thoại cho người dùng chọn file chính (hỗ trợ double-click).
+
+### 3. Đồng bộ thay đổi ngược lại file nén gốc
+Tính năng **độc đáo nhất** của công cụ:
+- Trước khi chạy: chụp "ảnh trạng thái" thư mục (thời gian sửa đổi + dung lượng từng file).
+- Sau khi đóng ứng dụng: nếu phát hiện thay đổi (save game, config, dữ liệu mới…), phần mềm hỏi người dùng có muốn **ghi đè các thay đổi vào file nén gốc** không.
+- Nếu đồng ý → tự động cập nhật file nén gốc.
+
+> 💡 **Lợi ích:** Dùng game/app trực tiếp từ file nén mà vẫn giữ được tiến trình, cấu hình — không lo mất dữ liệu.
+
+### 4. Dọn dẹp cache tự động
+Thư mục tạm `cache/run_<tên_file>` được **xóa sạch** sau khi phần mềm đóng, kể cả khi tắt app đột ngột.
+
+### 5. Ẩn cửa sổ CMD đen
+Cả engine giải nén lẫn ứng dụng con đều chạy **không hiện cửa sổ console** — giao diện gọn gàng, chuyên nghiệp.
+
+### 6. Giao diện thân thiện, đa luồng
+- Giao diện đơn giản, dễ dùng.
+- Quá trình giải nén + chạy app diễn ra trong **thread riêng** → không treo giao diện.
+- Thanh tiến trình và nhãn trạng thái cập nhật từng bước: *"Đang giải nén…" → "Phần mềm đang hoạt động…" → "Đang đồng bộ…"*.
+
+### 7. Kiểm tra và cảnh báo hệ thống
+- Tự động kiểm tra engine giải nén khi khởi động.
+- Báo lỗi rõ ràng nếu thiếu thành phần cần thiết.
+
+### 8. An toàn dữ liệu
+- Chỉ ghi đè file nén gốc **khi người dùng đồng ý** — không tự ý sửa.
+- Xử lý lỗi chặt chẽ, hiển thị thông báo lỗi rõ ràng.
+
+---
+
+## 🖥️ Yêu cầu hệ thống
+
+**Nexus Special Extract** được đóng gói thành **file `.exe` chạy độc lập** — **không cần cài đặt Python** hay bất kỳ thư viện nào. Chỉ cần:
+
+- Hệ điều hành **Windows 10 / 11**.
+- Chạy trực tiếp file `.exe` — không cần quyền Administrator.
+- Engine giải nén (`7za.exe`) đã được tích hợp sẵn trong bộ cài.
+
+> ✅ **Chỉ cần tải về và chạy — không cần cấu hình gì thêm.**
+
+---
+
+## 🎁 Kết luận
+
+**Nexus Special Extract** phù hợp cho những ai thường xuyên:
+- Test nhanh phần mềm/game đóng gói dạng nén.
+- Muốn dùng app trực tiếp từ file nén mà vẫn giữ được save/config.
+- Cần một công cụ nhỏ gọn, dễ dùng, không cần cài đặt phức tạp.
+
+Với thiết kế tối giản nhưng thông minh, công cụ giúp **tiết kiệm thời gian** và **tránh thao tác giải nén rườm rà** — tất cả chỉ trong vài cú click.
+
+---
+
+📬 **Phản hồi & đóng góp:**  
+Mọi ý kiến đóng góp, báo lỗi hoặc yêu cầu tính năng mới, vui lòng gửi qua link: https://docs.google.com/document/d/14KDCe50zQLsg3uFn4lQ8sdQ40pfbVWFDm4h0FOA2qGU/edit?usp=sharing
+
+> **Cảm ơn bạn đã quan tâm và sử dụng Nexus Special Extract!**  
+> Chúc bạn có những trải nghiệm tuyệt vời với công cụ này. 🚀
+
+### Tải phần mềm tại: https://drive.google.com/drive/folders/1npRNxjKXzxMgMD1gEqTL9tkAyzJ_GJF0?usp=sharing
