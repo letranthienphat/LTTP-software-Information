@@ -1,7 +1,7 @@
 # Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát)
 
 
-# LTTP AI Study (trước đây là LTTP AI Online)
+## LTTP AI Study (trước đây là LTTP AI Online)
 Ngày ra mắt: 15/11/2026
 Người tạo ra: Lê Trần Thiên Phát
 ## Lưu ý: Toàn bộ công nghệ trong phần mềm đều là các công nghệ tự phát triển hoàn toàn, không vi phạm bản quyền của các công cụ khác.
@@ -52,7 +52,7 @@ Người tạo ra: Lê Trần Thiên Phát
 ### Truy cập ngay tại đường link rất dễ nhớ: lttp-ai-online.streamlit.app
 
 
-# WEB GO — Trình duyệt của người làm chủ dữ liệu
+## WEB GO — Trình duyệt của người làm chủ dữ liệu
 
 Ngày ra mắt: 1/10/20226
 Người tạo ra: Lê Trần Thiên Phát
@@ -80,7 +80,7 @@ Lưu ý: Khi tải xuống nhớ tải toàn bộ thư mục kèm file sha256 đ
 
 
 
-# 📦 Nexus Special Extract v3.0.0 — Tính năng
+## 📦 Nexus Special Extract v3.0.0 — Tính năng
 
 ## Giới thiệu
 
