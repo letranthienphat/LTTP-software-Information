@@ -49,7 +49,7 @@ Người tạo ra: Lê Trần Thiên Phát
 * **AI Engine:** Google Generative AI (Gemini API — hỗ trợ Streaming & Vision)
 * **Lưu trữ & Bảo mật:** GitHub REST API, `cryptography` (AES-256-GCM, PBKDF2HMAC), `streamlit-cookies-controller`
 * **Xử lý tệp & Tài liệu:** `pypdf`, `Pillow`, `pytesseract`, `fpdf2`, Python `zipfile` & `xml.etree`
-### Truy cập ngay tại đường link rất dễ nhớ: lttp-ai-online.streamlit.app
+### Truy cập ngay tại đường link rất dễ nhớ lttp-ai-online.streamlit.app và video giới thiệu tại https://youtu.be/Z4wsXycbo6k?si=7hVPECnD6NUGQVin
 
 
 ## WEB GO — Trình duyệt của người làm chủ dữ liệu
