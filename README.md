@@ -160,3 +160,4 @@ Mọi ý kiến đóng góp, báo lỗi hoặc yêu cầu tính năng mới, vui
 > Chúc bạn có những trải nghiệm tuyệt vời với công cụ này. 🚀
 
 ### Tải phần mềm tại: https://drive.google.com/drive/folders/1npRNxjKXzxMgMD1gEqTL9tkAyzJ_GJF0?usp=sharing
+### Video tóm tắt tại: https://youtu.be/VgWkDEPFUbI
