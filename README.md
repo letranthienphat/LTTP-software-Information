@@ -161,3 +161,39 @@ Mọi ý kiến đóng góp, báo lỗi hoặc yêu cầu tính năng mới, vui
 
 ### Tải phần mềm tại: https://drive.google.com/drive/folders/1npRNxjKXzxMgMD1gEqTL9tkAyzJ_GJF0?usp=sharing
 ### Video tóm tắt tại: https://youtu.be/VgWkDEPFUbI
+
+
+
+# Bản đồ Dẫn đường - PyQt6 (Tải dần theo vị trí)
+
+Ứng dụng bản đồ và dẫn đường chạy trên máy tính (Desktop), kết hợp giao diện **PyQt6** cùng thư viện bản đồ web **Leaflet**.
+
+## 1. Tính năng chính
+* **Định vị GPS & Theo dõi tốc độ:** Tự động xác định vị trí qua GPS, hiển thị tọa độ theo thời gian thực và đo vận tốc di chuyển (`km/h`).
+* **Tìm kiếm & Chọn điểm đến:**
+  * Tìm kiếm địa chỉ hoặc tên địa điểm thông qua **Nominatim (OpenStreetMap)**[cite: 2].
+  * Hỗ trợ click trực tiếp lên bản đồ để lấy địa chỉ (Reverse Geocoding) và đặt điểm đến[cite: 2].
+  * Cung cấp liên kết mở nhanh địa điểm trên Google Maps[cite: 2].
+* **Tính toán lộ trình & Dẫn đường từng chặng:**
+  * Tìm đường đi tối ưu bằng dịch vụ định tuyến **OSRM**[cite: 2].
+  * Hiển thị khoảng cách, thời gian dự kiến và danh sách chi tiết từng bước rẽ (rẽ trái/phải, đi thẳng, vòng xuyến, quay đầu...)[cite: 2].
+  * Tự động cập nhật chặng tiếp theo và bám theo vị trí người dùng khi đang dẫn đường[cite: 2].
+* **Tải trước bản đồ thông minh (Preload theo vùng):**
+  * Khi xác định được GPS, ứng dụng tự động tải ngầm các mảnh bản đồ (tile) xung quanh vị trí hiện tại (mặc định bán kính `1000 km`, mức zoom từ `6` đến `12`)[cite: 2].
+  * Sắp xếp ưu tiên tải từ gần ra xa và từ mức zoom chi tiết trước, giúp khu vực lân cận hiển thị rõ nét ngay lập tức[cite: 2].
+  * Hiển thị huy hiệu tiến độ nhỏ gọn ở góc màn hình, không chặn thao tác xem hay kéo bản đồ của người dùng[cite: 2].
+* **Tùy chỉnh trên thanh Menu:**
+  * **Tệp:** Tải lại bản đồ (`F5`), Thoát (`Ctrl+Q`)[cite: 2].
+  * **Vùng tải:** Cho phép thay đổi bán kính tải (`100 km`, `500 km`, `1000 km`, `2000 km`), mức zoom tối đa (`8`, `10`, `11`, `12`, `13`) và kích hoạt tải lại vùng quanh vị trí hiện tại[cite: 2].
+
+## 2. Công nghệ & Kiến trúc
+* **Giao diện Desktop:** Python 3, `PyQt6`, `PyQt6-WebEngine` (tự động kiểm tra và cài đặt qua `pip` nếu thiếu thư viện)[cite: 2].
+* **Bản đồ & Giao diện Web:** HTML5/CSS3 nhúng trực tiếp, thư viện `Leaflet 1.9.4`, `Font Awesome 6.5.1`[cite: 2].
+* **Dịch vụ API sử dụng:** OpenStreetMap Tile Server, Nominatim API (tìm kiếm địa chỉ), OSRM API (tính toán lộ trình)[cite: 2].
+* **Tối ưu hiệu năng:**
+  * Cấp bộ nhớ đệm HTTP (HTTP Cache) tối đa **500 MB** cho trình duyệt nhúng để lưu trữ tile đã tải[cite: 2].
+  * Tắt hiệu ứng mờ dần của tile (`fadeAnimation: false`), dùng Canvas để vẽ đường đi và kiểm tra thay đổi DOM trước khi cập nhật nhằm chống nhấp nháy màn hình[cite: 2].
+  * Phân tải đồng thời tối đa 6 luồng qua 3 máy chủ phụ (`a`, `b`, `c`) của OpenStreetMap[cite: 2].
+
+
+#### Tải phần mềm tại https://drive.google.com/drive/folders/19BGhjTzvYUeJDEHkZKI_qLecGgzBUydd?usp=sharing
