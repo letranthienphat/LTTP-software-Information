@@ -197,3 +197,30 @@ Mọi ý kiến đóng góp, báo lỗi hoặc yêu cầu tính năng mới, vui
 
 
 #### Tải phần mềm tại https://drive.google.com/drive/folders/19BGhjTzvYUeJDEHkZKI_qLecGgzBUydd?usp=sharing
+
+
+
+## Zenybyte Messenger
+
+> **Zenybyte - Connect with others easier**
+
+Chào mừng bạn đến với **Zenybyte Messenger** — không gian trò chuyện trực tuyến hiện đại, nhanh chóng và hoàn toàn miễn phí ngay trên trình duyệt web mà không cần cài đặt phức tạp. Dù bạn muốn tán gẫu cùng cộng đồng, kết nối riêng tư với bạn bè hay chia sẻ những khoảnh khắc thú vị, mọi thứ đều được gói gọn trong một giao diện tinh tế và dễ sử dụng.
+
+### Điều gì khiến bạn yêu thích Zenybyte Messenger?
+
+- **Trò chuyện ngay không cần đăng ký:** Bạn chỉ cần chọn một tên hiển thị yêu thích và vào thẳng **Phòng chat cộng đồng** với tư cách Khách để giao lưu cùng mọi người.
+- **Kết nối cộng đồng sôi động:** Nơi tất cả thành viên và khách vãng lai cùng trò chuyện, trao đổi ý tưởng và kết nối trong một không gian chung đầy năng lượng.
+- **Không gian riêng tư cùng bạn bè:** Tạo tài khoản chỉ trong vài giây để tìm kiếm, gửi lời mời kết bạn, theo dõi trạng thái trực tuyến và nhắn tin 1-1 hoàn toàn riêng tư.
+- **Đăng nhập một lần, tiện lợi cả tháng:** Với tính năng **Ghi nhớ đăng nhập**, bạn không cần phải nhập lại mật khẩu mỗi khi quay lại — tự động kết nối trong suốt 30 ngày.
+- **Tin nhắn đến tức thì:** Hệ thống làm mới thông minh giúp cuộc trò chuyện luôn mượt mà, liền mạch mà không cần tải lại trang.
+- **Chia sẻ cảm xúc & đa phương tiện dễ dàng:**
+  - Gửi và xem trực tiếp **hình ảnh, video, âm thanh** và các tệp tài liệu (lên đến **25MB**) ngay trong khung chat.
+  - **Trả lời (Reply)** trực tiếp từng tin nhắn giúp câu chuyện không bao giờ bị trôi hay nhầm lẫn.
+  - Kho **biểu tượng cảm xúc (Emoji)** sinh động và thanh **tìm kiếm thông minh** giúp bạn tìm lại tin nhắn cũ chỉ trong tích tắc.
+- **Giao diện đẹp mắt & Đa ngôn ngữ:** Thiết kế phong cách kính mờ dịu mắt, phân biệt rõ ràng màu sắc giữa tin nhắn của bạn và người đối diện. Hỗ trợ chuyển đổi mượt mà giữa **Tiếng Việt** và **English**, tự động hiển thị đúng giờ địa phương của bạn.
+
+### Bắt đầu trò chuyện ngay hôm nay!
+
+1. **Khám phá nhanh:** Chọn tab **Khách**, nhập tên hiển thị của bạn và bắt đầu trò chuyện cùng cộng đồng ngay lập tức.
+2. **Trải nghiệm trọn vẹn:** Chuyển sang tab **Đăng ký** để sở hữu tài khoản riêng, kết bạn bốn phương và lưu giữ những cuộc trò chuyện riêng tư của bạn.
+3. **Truy cập ngay link: zenybyte-messenger.streamlit.app để không bỏ lỡ!**
