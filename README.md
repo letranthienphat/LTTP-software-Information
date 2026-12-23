@@ -1,4 +1,4 @@
-# Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát) (xem các video giới thiệu tại https://youtube.com/@letranthienphat?si=w8EIaN6qRy_NqaRm)
+# Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát) (xem các video giới thiệu tại youtube.com/@letranthienphat)
 
 
 ## Zenybyte AI Study (trước đây là LTTP AI Study/LTTP AI Online)
