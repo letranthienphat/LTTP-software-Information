@@ -1,7 +1,7 @@
 # Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát) (xem các video giới thiệu tại https://youtube.com/@letranthienphat?si=w8EIaN6qRy_NqaRm)
 
 
-## LTTP AI Study (trước đây là LTTP AI Online)
+## Zenybyte AI Study (trước đây là LTTP AI Study/LTTP AI Online)
 Ngày ra mắt: 15/11/2026
 Người tạo ra: Lê Trần Thiên Phát
 ## Lưu ý: Toàn bộ công nghệ trong phần mềm đều là các công nghệ tự phát triển hoàn toàn, không vi phạm bản quyền của các công cụ khác.
@@ -49,7 +49,7 @@ Người tạo ra: Lê Trần Thiên Phát
 * **AI Engine:** Google Generative AI (Gemini API — hỗ trợ Streaming & Vision)
 * **Lưu trữ & Bảo mật:** GitHub REST API, `cryptography` (AES-256-GCM, PBKDF2HMAC), `streamlit-cookies-controller`
 * **Xử lý tệp & Tài liệu:** `pypdf`, `Pillow`, `pytesseract`, `fpdf2`, Python `zipfile` & `xml.etree`
-### Truy cập ngay tại đường link rất dễ nhớ lttp-ai-online.streamlit.app và video giới thiệu tại https://youtu.be/Z4wsXycbo6k?si=7hVPECnD6NUGQVin
+### Truy cập ngay tại đường link rất dễ nhớ zenybyte.streamlit.app và video giới thiệu tại https://youtu.be/Z4wsXycbo6k?si=7hVPECnD6NUGQVin
 
 
 ## WEB GO — Trình duyệt của người làm chủ dữ liệu
