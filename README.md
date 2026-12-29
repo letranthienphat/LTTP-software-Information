@@ -1,5 +1,6 @@
 # Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát) (xem các video giới thiệu tại https://youtube.com/@letranthienphat?si=DycB_DRG05g2xZAX)
 
+## Gửi phản hồi tại tranthienphatle@gmail.com với tiêu đề "Phản hồi phần mềm" để chia sẻ trải nghiệm của bạn.
 
 ## Zenybyte AI Study (trước đây là LTTP AI Study/LTTP AI Online)
 Ngày ra mắt: 15/11/2026
