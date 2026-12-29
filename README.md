@@ -224,3 +224,12 @@ Chào mừng bạn đến với **Zenybyte Messenger** — không gian trò chuy
 1. **Khám phá nhanh:** Chọn tab **Khách**, nhập tên hiển thị của bạn và bắt đầu trò chuyện cùng cộng đồng ngay lập tức.
 2. **Trải nghiệm trọn vẹn:** Chuyển sang tab **Đăng ký** để sở hữu tài khoản riêng, kết bạn bốn phương và lưu giữ những cuộc trò chuyện riêng tư của bạn.
 3. **Truy cập ngay link: zenybyte-messenger.streamlit.app để không bỏ lỡ!**
+
+## ZENYBYTE TRANSFER - GIẢI PHÁP TRUYỀN DỮ LIỆU TỐC ĐỘ CAO GIỮA ĐIỆN THOẠI VÀ MÁY TÍNH 
+**Zenybyte Transfer** là ứng dụng phía laptop viết bằng Python, hỗ trợ truyền nhiều tệp tin và toàn bộ thư mục qua mạng nội bộ giữa laptop và điện thoại, đi kèm giao diện **Tkinter**.
+
+**Điều gì khiến nó nổi bật?** Là phần mềm đầu tiên từ LTTP hỗ trợ chính thức phiên bản trên cả điện thoại và máy tính thay vì chỉ hỗ trợ trên máy tính như trước đây bởi việc làm phần mềm phổ thông dùng được trên điện thoại rất khó.
+
+**Lý do chọn nó thay vì các phần mềm khác?** Phần mềm này đã được thử nghiệm và tối ưu để có dung lượng rất nhẹ (chỉ khoảng vài MB) nhưng lại đầy đủ các chức năng cần thiết để truyền file tốc độ nhanh. Zenybyte Transfer hoàn toàn không thu thập dữ liệu trên máy người dùng và phần mềm chỉ dùng wifi cho mục đích truyền file.
+
+### Bắt đầu trải nghiệm ngay tại https://drive.google.com/drive/folders/1E-9sSJkFgODPYi-4uJRC9QwJqRQRsaeK?usp=sharing
