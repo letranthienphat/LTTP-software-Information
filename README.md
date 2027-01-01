@@ -1,4 +1,4 @@
-# ------------VIETNAMESE----------
+## -----------------VIETNAMESE---------------
 
 # Toàn bộ thông tin về các phần mềm của letranthienphat (Lê Trần Thiên Phát) (xem các video giới thiệu tại https://youtube.com/@letranthienphat?si=DycB_DRG05g2xZAX)
 
@@ -228,7 +228,7 @@ Chào mừng bạn đến với **Zenybyte Messenger** — không gian trò chuy
 2. **Trải nghiệm trọn vẹn:** Chuyển sang tab **Đăng ký** để sở hữu tài khoản riêng, kết bạn bốn phương và lưu giữ những cuộc trò chuyện riêng tư của bạn.
 3. **Truy cập ngay link: zenybyte-messenger.streamlit.app để không bỏ lỡ!**
 
-## ZENYBYTE TRANSFER - GIẢI PHÁP TRUYỀN DỮ LIỆU TỐC ĐỘ CAO GIỮA ĐIỆN THOẠI VÀ MÁY TÍNH 
+## ZENYBYTE TRANSFER - GIẢI PHÁP TRUYỀN DỮ LIỆU TỐC ĐỘ CAO GIỮA ĐIỆN THOẠI VÀ MÁY TÍNH (HỖ TRỢ TIẾNG VIỆT & TIẾNG ANH)
 **Zenybyte Transfer** là ứng dụng phía laptop viết bằng Python, hỗ trợ truyền nhiều tệp tin và toàn bộ thư mục qua mạng nội bộ giữa laptop và điện thoại, đi kèm giao diện **Tkinter**.
 
 **Điều gì khiến nó nổi bật?** Là phần mềm đầu tiên từ LTTP hỗ trợ chính thức phiên bản trên cả điện thoại và máy tính thay vì chỉ hỗ trợ trên máy tính như trước đây bởi việc làm phần mềm phổ thông dùng được trên điện thoại rất khó.
@@ -236,3 +236,109 @@ Chào mừng bạn đến với **Zenybyte Messenger** — không gian trò chuy
 **Lý do chọn nó thay vì các phần mềm khác?** Phần mềm này đã được thử nghiệm và tối ưu để có dung lượng rất nhẹ (chỉ khoảng vài MB) nhưng lại đầy đủ các chức năng cần thiết để truyền file tốc độ nhanh. Zenybyte Transfer hoàn toàn không thu thập dữ liệu trên máy người dùng và phần mềm chỉ dùng wifi cho mục đích truyền file.
 
 ### Bắt đầu trải nghiệm ngay tại https://drive.google.com/drive/folders/1E-9sSJkFgODPYi-4uJRC9QwJqRQRsaeK?usp=sharing
+
+## ---------------ENGLISH---------------
+# Comprehensive information regarding software developed by letranthienphat (Lê Trần Thiên Phát) (view introductory videos at https://youtube.com/@letranthienphat?si=DycB_DRG05g2xZAX)
+
+## Please send your feedback to tranthienphatle@gmail.com with the subject line "Software Feedback" to share your experience.
+
+## Zenybyte AI Study (formerly LTTP AI Study/LTTP AI Online)
+Launch Date: November 15, 2026
+Creator: Lê Trần Thiên Phát
+## Note: All technology integrated into this software is entirely self-developed and does not infringe upon the copyrights of any other tools.
+## ✨ Key Features
+
+### 🎓 1. In-depth Learning Assistant & Tools
+* **Personalized Learning Paths:** Tailored to your academic level (Primary, Middle School, High School, University, or Self-study), specific subjects (Mathematics, Physics, Chemistry, Biology, Literature, History, Geography, English, Informatics, Civics, etc.), and your preferred tutoring style (Guided Inquiry, Detailed Explanation, Full Solutions, or Exam Preparation).
+* **Quick-Action Toolkit:** Built-in specialized functions, including: *Concept Explanation, Step-by-Step Problem Solving, Assignment Grading/Correction, Knowledge Summarization, Flashcard Creation, and Study Planning.*
+* **Interactive, Auto-Graded Quizzes:** Automatically generates multiple-choice quizzes (3–10 questions) based on a chosen topic or uploaded materials. Features include instant grading, a progress tracker, and detailed explanations for every answer. * **English Pronunciation Practice (TTS):** Features an integrated text-to-speech tool (Web Speech API) that automatically extracts English dialogues or vocabulary from AI responses; includes customizable voice options and a slow-playback speed setting.
+
+### 🔬 2. LTTP DocLens — Intelligent Document Reading & Analysis
+* **Multi-format Support:** Upload up to 5 files per session (max 15MB per file), including:
+* **Office Documents & Data:** PDF (including scanned PDFs), Word (`.docx`), PowerPoint (`.pptx`), Excel (`.xlsx`), `.csv`, `.tsv`, `.txt`, `.md`, `.json`, `.html`, `.xml`. 
+* **Images:** `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.bmp`, `.tiff` (utilizes Vision OCR & Tesseract to recognize handwriting, LaTeX mathematical formulas, diagrams, and graphs). 
+* **Source Code:** Supports over 30 programming languages ​​(`.py`, `.js`, `.ts`, `.java`, `.cpp`, `.sql`, `.html`, `.css`, etc.).
+* **Automatic Categorization & Indexing:** Analyzes document structure into distinct blocks (e.g., *Questions, Tables, Source Code, Formulas, Headings*) and identifies the subject matter and language to optimize context for the AI.
+
+### 🔍 3. Multi-source Research & Lookup (Study Tools)
+* **Dual Lookup Modes:**
+* **Quick Lookup:** Retrieve current information or definitions via DuckDuckGo, SearX, and Wikipedia, or extract content directly from a URL; includes a precise mathematical expression calculator. * **Deep Analysis:** Searches across multiple engines simultaneously, reads the full text of reputable websites, and **automatically cross-references data** between sources to assess reliability, while providing citations `[1][2]`.
+* **Independent Quick Lookup Mode:** Allows for rapid Q&A sessions that remain unaffected by your previous chat history.
+
+### 📊 4. Progress Tracking & Study Material Export
+* **Visual Learning Statistics:** Tracks your learning streak, total questions asked, exercises completed, quiz accuracy rates, a 14-day activity chart, and a breakdown by subject.
+* **Multi-Format Data Export:**
+* **Markdown (`.md`):** Save entire conversations or selected responses. 
+* **PDF (`.pdf`):** Export study materials with full support for Vietnamese Unicode fonts. 
+* **Anki Flashcards (`.txt`):** Automatically extract flashcard tables, Q&A pairs, or quiz sets into a standard format ready for direct import into the Anki software.
+
+### ⚡ 5. User Experience & Performance
+* **Multi-Chat Threads:** Each conversation runs on a separate background thread; users can switch between chats without interrupting the AI ​​while it is generating a response.
+* **Customizable Response Display:** Offers 3 typing modes (*Adaptive smooth, Fixed speed, and Instant display*). * **Smart Draft Saving:** Automatically saves content currently being drafted (20 words or more) to a cookie, preventing data loss if the page is reloaded.
+* **Multilingual & Interface Options:** Supports both **Vietnamese and English**, with a choice between **Light** (eye-friendly) and **Dark** themes.
+
+### 🛡️ 6. Security, Storage & System Administration
+* **End-to-End Conversation Encryption:** All chat history is compressed using `zlib` and encrypted with the **AES-256-GCM** standard before being stored in a GitHub repository (`users_db.json`).
+* **Asynchronous Writing & Failover Mechanism:** Features a background data-writing queue (to avoid SHA conflicts and GitHub API rate limits), along with an automated failover system that switches API keys or models if an overload error occurs.
+* **Guest Mode & Device Remember-Me:** Allows users to try the service without registration (limited to 100 queries per day) or enables automatic login for 30 days on trusted devices.
+
+## 🛠️ Technologies Used
+* **Frontend & Backend:** Python, Streamlit (`>=1.39`)
+* **AI Engine:** Google Generative AI (Gemini API — supports streaming and vision capabilities)
+* **Storage & Security:**GitHub REST API, `cryptography` (AES-256-GCM, PBKDF2HMAC), `streamlit-cookies-controller`
+* **File & Document Processing:** `pypdf`, `Pillow`, `pytesseract`, `fpdf2`, Python `zipfile` & `xml.etree`
+### Access it now via the easy-to-remember link: zenybyte.streamlit.app. Watch the introductory video here: https://youtu.be/Z4wsXycbo6k?si=7hVPECnD6NUGQVin
+
+
+## WEB GO — A Browser for Those Who Own Their Data
+
+Launch Date: October 1, 2026
+Creator: Lê Trần Thiên Phát
+
+WEB GO does not compete with Chrome or Edge in terms of the number of extensions. It is built around a different philosophy: absolute speed, privacy by default, deep customizability, and complete ownership of your own data. Every line of code in WEB GO serves a specific purpose; nothing is hidden behind layers of polished UI.
+
+A core feature of WEB GO is its automated Tab Lifecycle management system. After 30 seconds of inactivity, a background tab becomes "Frozen"—CPU usage drops to 0%, while the content remains in RAM for instant access. After 5 minutes, the tab transitions to "Discarded"—releasing all associated RAM while retaining the URL, and automatically reloading the content when you click on it. The timer is reset whenever a tab is opened, closed, or dragged and dropped, ensuring that no tab is accidentally frozen.
+
+It also includes a 64-connection multi-threaded downloader (Max-Speed ​​Downloader). WEB GO checks the `Accept-Ranges` header, splits a file into 64 segments, and downloads them in parallel using 64 threads—delivering speeds 5–20 times faster than standard downloads for large files. Features a lock-free monitoring mechanism, progressive retry backoff, and a single-threaded fallback mode for servers that lack full support. Includes a dedicated Download Manager (Ctrl+J) that tracks the progress of individual files.
+
+Equipped with the LTTP (Lightweight Trust & Threat Protection) security layer. It performs real-time URL analysis—detecting '@' symbols within the authority component, the use of Punycode/IDN, high-risk TLDs, or deeply nested subdomains combined with phishing-related keywords. It blocks non-standard URI schemes, prevents access to `file://` resources from web pages, and detects HTTPS-to-HTTP downgrades. All security decisions are logged to `security.log` for auditing purposes.
+
+Offers a truly isolated Incognito mode. It utilizes a separate `QWebEngineProfile` with `setOffTheRecord(True)`—ensuring no data is written to disk (no storage, cache, or cookies). When exiting Incognito mode, the browser automatically closes all relevant tabs before deleting the profile, effectively preventing common application crashes.
+
+NEW — Offline Reader. An exclusive feature not found in any commercial browser: with a single click, WEB GO extracts the core content of an article (stripping away ads, sidebars, and menus), downloads all images, and packages everything into a self-contained HTML file stored in `~/.webgo_data/offline/`. This includes metadata such as the title, author, save date, and original URL. You can revisit these articles at any time—even without an internet connection or if the original content has been taken down. A dedicated library interface allows you to manage your saved articles, with options to search, delete, or export them as PDFs.
+
+NEW — Auto-Updater. Upon startup, WEB GO automatically checks for new versions via GitHub Releases (this can be disabled in Settings). If an update is available, it displays the changelog and allows you to download a single executable file. The application verifies the file's SHA-256 hash and replaces itself during the next launch—no need to open a separate browser or perform manual installation steps. NEW — "About" page in Settings. Click "About" within the Settings dialog to view the README directly from GitHub—beautifully rendered with Markdown—complete with "Open on GitHub" and "Check for Updates" buttons.
+
+All data is contained within a single directory: `~/.webgo_data/`. Bookmarks, history, settings, profiles, cache, security logs, and offline articles—everything can be copied to another machine, backed up via `rsync`, or wiped clean using `rm -rf`.
+
+Download WEB GO here: https://drive.google.com/drive/folders/1gbdu7QhDQjlhOk2xlIsmGZ-PK6UJDZH4?usp=sharing
+Note: When downloading, please ensure you download the entire folder, including the `sha256` file provided with the software, to maintain security.
+
+
+
+## 📦 Nexus Special Extract v3.0.0 — Features
+
+## Introduction
+
+**Nexus Special Extract** is a lightweight tool for Windows that allows you to **run** software, games, or applications directly from within a `.7z` or `.zip` archive—**without the need for manual extraction**. Its standout feature: the tool **automatically detects and synchronizes any changes** (such as game saves, configuration files, or new data) back into the original archive once you are finished.
+
+Developed by **Trần Thiên Phát** — open-source code available at:
+🔗 https://github.com/letranthienphat/Nexus-Special-Extract
+
+---
+
+## ✨ Key Features
+
+### 1. Run directly from an archive — no manual extraction required
+Simply select a `.7z` or `.zip` file and launch it. The software automatically extracts contents into a temporary cache directory (`cache/`), locates the executable file, and launches it immediately—eliminating the need for manual, cumbersome extraction steps.
+
+### 2. Automatic Executable Detection
+Once extraction is complete, the tool scans the entire directory tree to identify `.exe`, `.bat`, or `.cmd` files:
+- **Single file found** → launches automatically.
+- **Multiple files found** → displays a dialog box for the user to select the primary executable (supports double-click).
+
+### 3. Synchronizing Changes Back to the Original Archive
+The tool’s **most unique feature**:
+- Before execution: it captures a "snapshot" of the directory state (including modification timestamps and file sizes).
+- After the application is closed: if any changes are detected (such as game saves, configuration updates, or new data), the software prompts the user to decide whether to **overwrite the original archive with these changes**.
+- If the user consents...
